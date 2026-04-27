@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "JUXulyi7XDs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\bikon\\Desktop\\proj\\CyberShield-Ops\\CyberShield-OPs\\backend\\CyberShield.Api\\CyberShield.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\bikon\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\bikon\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
